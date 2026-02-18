@@ -1,0 +1,931 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "fullName": "System Administrator",
+      "role": "admin",
+      "branchId": "all",
+      "pinHash": "094cc2aef4542523928c9493b8fa49c146f02345abe30ad3ced0d143e122c9a9d8a42ce4eda91560793f0315f84eef2f672929a913db4b40c05d181209dab2c0",
+      "pinSalt": "f87bf9ff337862e27220ac10aba59670",
+      "isActive": true,
+      "createdAt": "2026-02-15T11:21:19.151Z"
+    },
+    {
+      "id": 2,
+      "username": "cash1",
+      "fullName": "Cash One",
+      "role": "cashier",
+      "branchId": 1,
+      "pinHash": "767d0e16f446cd91bbc9ea361eea2b87b289ee694e04971c87ef84f334eec3011b868eaa8d5979f940c60e809439716d1b5880bef3d740b6ba97472919c7ef54",
+      "pinSalt": "d10b9cd6a99f4d307b86c13673ec5c7e",
+      "isActive": true,
+      "createdAt": "2026-02-15T12:46:22.854Z"
+    },
+    {
+      "id": 3,
+      "username": "dev",
+      "fullName": "Developer Admin",
+      "role": "admin",
+      "branchId": "all",
+      "pinHash": "404d36a401a6b2029df43b6c5fce9f86d9c454e8362eaee5445017e472472046007686afc91172dfbae59223c41c0c5aaab877a36c3359b2d2344685698cc78e",
+      "pinSalt": "0f54316f47c265ac93513e07ba8c81e0",
+      "isActive": true,
+      "createdAt": "2026-02-15T13:27:36.029Z"
+    },
+    {
+      "id": 4,
+      "username": "kh",
+      "fullName": "khaled",
+      "role": "cashier",
+      "branchId": 1,
+      "pinHash": "90a61ea361ae04b3397410dbe9d75261cd1447b50d44d19cec73f447b19a7747365d147f3477ec08172924d2eb38f8a7d70a1d4a8d007d6c1cf867084c605463",
+      "pinSalt": "66cc99e9fd4e6cf902fcd58d8f25edd6",
+      "isActive": true,
+      "createdAt": "2026-02-15T14:53:40.063Z"
+    }
+  ],
+  "sessions": [
+    {
+      "token": "d137c8f4864c59db5ffc20959d87ab531c8140785baac86ede80546ddb488237",
+      "userId": 1,
+      "expiresAt": "2026-02-15T23:21:38.654Z",
+      "createdAt": "2026-02-15T11:21:38.655Z"
+    },
+    {
+      "token": "1c51d4f2b2d98f052bfe3eede1ed44f81c39da3793ee11c84800ce6c93445760",
+      "userId": 1,
+      "expiresAt": "2026-02-16T00:02:52.469Z",
+      "createdAt": "2026-02-15T12:02:52.469Z"
+    },
+    {
+      "token": "c41d87a203f8e06545c821c4c1b2baa96be8835c879f9b12b5e795ea29ec9c48",
+      "userId": 1,
+      "expiresAt": "2026-02-16T00:27:13.799Z",
+      "createdAt": "2026-02-15T12:27:13.800Z"
+    },
+    {
+      "token": "1a9b5c523976154b973dfc9ca629f6d2b4619231024aa4bc8e11b7c3c80edfb8",
+      "userId": 1,
+      "expiresAt": "2026-02-16T00:46:22.631Z",
+      "createdAt": "2026-02-15T12:46:22.632Z"
+    },
+    {
+      "token": "374657161f4b9c899b6924463fee57a4aa035930546613ebe5495b364dc1b67b",
+      "userId": 2,
+      "expiresAt": "2026-02-16T00:46:22.959Z",
+      "createdAt": "2026-02-15T12:46:22.959Z"
+    },
+    {
+      "token": "ab2ab418f57540bcc66fc9048e6b4d681737053a08146e78478cf4f0dff1493c",
+      "userId": 1,
+      "expiresAt": "2026-02-16T01:18:18.042Z",
+      "createdAt": "2026-02-15T13:18:18.043Z"
+    },
+    {
+      "token": "e6c7f308ed48ff8a525641f78bd77cc0bc0bd339b382b584be48167aa17d9bf2",
+      "userId": 1,
+      "expiresAt": "2026-02-16T01:27:35.796Z",
+      "createdAt": "2026-02-15T13:27:35.798Z"
+    },
+    {
+      "token": "ccd107696d1f7bb16002795b6cdda87a3f3d89fc82194ce52a53247a1bf2a2b4",
+      "userId": 3,
+      "expiresAt": "2026-02-16T01:43:29.417Z",
+      "createdAt": "2026-02-15T13:43:29.417Z"
+    },
+    {
+      "token": "ba53cc7810187f52704a4ff4a7c6a846aba8db95ba74d8afa700fc27ec582756",
+      "userId": 3,
+      "expiresAt": "2026-02-16T01:52:30.812Z",
+      "createdAt": "2026-02-15T13:52:30.813Z"
+    },
+    {
+      "token": "8849cf087b9827cfdfc26c3fc03dc2a4715c6c0a506d82f68e98b265060a3d72",
+      "userId": 1,
+      "expiresAt": "2026-02-16T02:19:45.644Z",
+      "createdAt": "2026-02-15T14:19:45.644Z"
+    },
+    {
+      "token": "dca324445a5a8e49b5dc36986239bbb6fe7f53d434a38ae895b94a56754881e9",
+      "userId": 1,
+      "expiresAt": "2026-02-16T02:24:01.770Z",
+      "createdAt": "2026-02-15T14:24:01.771Z"
+    },
+    {
+      "token": "5ed7274bc6da9812ab91a71fd3d3f9ca0bfffd9e3ea3fa270e83b22f13b52f33",
+      "userId": 3,
+      "expiresAt": "2026-02-16T02:29:49.755Z",
+      "createdAt": "2026-02-15T14:29:49.755Z"
+    },
+    {
+      "token": "79f7b5006bf9e34bc3501ffb8bbf2cb49951846dfcb17f91ef54abca75f0f214",
+      "userId": 1,
+      "expiresAt": "2026-02-16T03:14:09.392Z",
+      "createdAt": "2026-02-15T15:14:09.392Z"
+    },
+    {
+      "token": "76b4ce18873c291f13c54bbc4886878603bd712c395ca574bad85019b4ee72b6",
+      "userId": 1,
+      "expiresAt": "2026-02-16T03:19:55.581Z",
+      "createdAt": "2026-02-15T15:19:55.582Z"
+    },
+    {
+      "token": "66752637e8bdd8c8b38dae7e04d1b979e9d7da34c21f637643eab274e335aa4f",
+      "userId": 3,
+      "expiresAt": "2026-02-18T21:10:57.129Z",
+      "createdAt": "2026-02-18T09:10:57.129Z"
+    }
+  ],
+  "yawmia": [
+    {
+      "id": 1,
+      "yawmia_date": "2026-02-15T12:27:13.975Z",
+      "username": "System Administrator",
+      "inout": "in",
+      "text": "مبيعات POS - فاتورة #1",
+      "value": 85,
+      "type": "مبيعات",
+      "branchId": 1,
+      "status": "pending",
+      "createdAt": "2026-02-15T12:27:13.975Z"
+    },
+    {
+      "id": 2,
+      "yawmia_date": "2026-02-15T13:56:35.935Z",
+      "username": "Developer Admin",
+      "inout": "in",
+      "text": "مبيعات POS - فاتورة #2",
+      "value": 305,
+      "type": "مبيعات",
+      "branchId": 1,
+      "status": "pending",
+      "createdAt": "2026-02-15T13:56:35.935Z"
+    },
+    {
+      "id": 3,
+      "yawmia_date": "2026-02-15T14:30:05.913Z",
+      "username": "Developer Admin",
+      "inout": "in",
+      "text": "مبيعات POS - فاتورة #3",
+      "value": 270,
+      "type": "مبيعات",
+      "branchId": 1,
+      "status": "pending",
+      "createdAt": "2026-02-15T14:30:05.913Z"
+    },
+    {
+      "id": 4,
+      "yawmia_date": "2026-02-15T14:45:45.570Z",
+      "username": "Developer Admin",
+      "inout": "in",
+      "text": "مبيعات POS - فاتورة #4",
+      "value": 425,
+      "type": "مبيعات",
+      "branchId": 1,
+      "status": "pending",
+      "createdAt": "2026-02-15T14:45:45.570Z"
+    },
+    {
+      "id": 5,
+      "yawmia_date": "2026-02-15T14:48:32.028Z",
+      "username": "Developer Admin",
+      "inout": "in",
+      "text": "مبيعات POS - فاتورة #5",
+      "value": 425,
+      "type": "مبيعات",
+      "branchId": 1,
+      "status": "pending",
+      "createdAt": "2026-02-15T14:48:32.028Z"
+    },
+    {
+      "id": 6,
+      "yawmia_date": "2026-02-15T14:49:38.603Z",
+      "username": "Developer Admin",
+      "inout": "in",
+      "text": "مبيعات POS - فاتورة #6",
+      "value": 205,
+      "type": "مبيعات",
+      "branchId": 1,
+      "status": "pending",
+      "createdAt": "2026-02-15T14:49:38.603Z"
+    }
+  ],
+  "movements": [
+    {
+      "id": 1,
+      "type": "تحويل صادر لـ ??? ???????",
+      "branchId": 0,
+      "itemName": "????? ???? ?????",
+      "qty": 2,
+      "value": 0,
+      "date": "2026-02-15T12:27:14.003Z",
+      "toBranchId": 1
+    },
+    {
+      "id": 2,
+      "type": "تأكيد استلام وارد - ??? ???????",
+      "branchId": 1,
+      "itemName": "????? ???? ?????",
+      "qty": 2,
+      "value": 0,
+      "date": "2026-02-15T12:27:14.036Z"
+    },
+    {
+      "id": 3,
+      "type": "تحويل صادر لـ فرع العشرين",
+      "branchId": 0,
+      "itemName": "خبز برجر صابح",
+      "qty": 10,
+      "value": 0,
+      "date": "2026-02-15T14:51:02.360Z",
+      "toBranchId": 1
+    },
+    {
+      "id": 4,
+      "type": "تصنيع داخلي",
+      "branchId": 0,
+      "itemName": "أقراص برجر متبلة",
+      "qty": 50,
+      "value": 0,
+      "date": "2026-02-15T14:51:40.728Z"
+    },
+    {
+      "id": 5,
+      "type": "تحويل صادر لـ فرع الدقي",
+      "branchId": 0,
+      "itemName": "أقراص برجر متبلة",
+      "qty": 50,
+      "value": 0,
+      "date": "2026-02-15T14:51:43.733Z",
+      "toBranchId": 2
+    },
+    {
+      "id": 6,
+      "type": "تحويل صادر لـ فرع العشرين",
+      "branchId": 0,
+      "itemName": "خبز برجر صابح",
+      "qty": 1,
+      "value": 0,
+      "date": "2026-02-18T08:23:43.818Z",
+      "toBranchId": 1
+    },
+    {
+      "id": 7,
+      "type": "تأكيد استلام وارد - فرع العشرين",
+      "branchId": 1,
+      "itemName": "خبز برجر صابح",
+      "qty": 1,
+      "value": 0,
+      "date": "2026-02-18T08:23:57.703Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "customerId": null,
+      "items": [
+        {
+          "id": 1,
+          "barcode": "101",
+          "name": "???? ???? ??????",
+          "quantity": 1,
+          "selling_price": 85
+        }
+      ],
+      "total": 85,
+      "paymentMethod": "cash",
+      "orderType": "takeaway",
+      "deliveryStatus": "paid",
+      "timestamp": "2026-02-15T12:27:13.975Z",
+      "branchId": 1
+    },
+    {
+      "id": 2,
+      "customerId": 1,
+      "items": [
+        {
+          "id": 1771163793300,
+          "inv_no": 0,
+          "barcode": "101",
+          "name": "برجر دجاج كلاسيك",
+          "selling_price": 85,
+          "quantity": 2,
+          "specs": []
+        },
+        {
+          "id": 1771163793618,
+          "inv_no": 0,
+          "barcode": "102",
+          "name": "برجر لحم مشوي",
+          "selling_price": 120,
+          "quantity": 1,
+          "specs": []
+        }
+      ],
+      "total": 305,
+      "paymentMethod": "cash",
+      "orderType": "delivery",
+      "selectedAddress": "حي الدقي: شارع النيل، عمارة 2",
+      "deliveryStatus": "paid",
+      "timestamp": "2026-02-15T13:56:35.935Z",
+      "branchId": 1
+    },
+    {
+      "id": 3,
+      "customerId": 1,
+      "items": [
+        {
+          "id": 1771165803298,
+          "inv_no": 0,
+          "barcode": "101",
+          "name": "برجر دجاج كلاسيك",
+          "selling_price": 85,
+          "quantity": 3,
+          "specs": []
+        }
+      ],
+      "total": 270,
+      "paymentMethod": "cash",
+      "orderType": "delivery",
+      "selectedAddress": "حي الدقي: شارع النيل، عمارة 2",
+      "deliveryStatus": "paid",
+      "timestamp": "2026-02-15T14:30:05.913Z",
+      "branchId": 1
+    },
+    {
+      "id": 4,
+      "customerId": 1,
+      "items": [
+        {
+          "id": 1771166731624,
+          "inv_no": 0,
+          "barcode": "101",
+          "name": "برجر دجاج كلاسيك",
+          "selling_price": 85,
+          "quantity": 2,
+          "specs": []
+        },
+        {
+          "id": 1771166732037,
+          "inv_no": 0,
+          "barcode": "102",
+          "name": "برجر لحم مشوي",
+          "selling_price": 120,
+          "quantity": 2,
+          "specs": []
+        }
+      ],
+      "total": 425,
+      "paymentMethod": "cash",
+      "orderType": "delivery",
+      "selectedAddress": "حي الدقي: شارع النيل، عمارة 2",
+      "deliveryStatus": "paid",
+      "timestamp": "2026-02-15T14:45:45.570Z",
+      "branchId": 1
+    },
+    {
+      "id": 5,
+      "customerId": 1,
+      "items": [
+        {
+          "id": 1771166731624,
+          "inv_no": 0,
+          "barcode": "101",
+          "name": "برجر دجاج كلاسيك",
+          "selling_price": 85,
+          "quantity": 2,
+          "specs": []
+        },
+        {
+          "id": 1771166732037,
+          "inv_no": 0,
+          "barcode": "102",
+          "name": "برجر لحم مشوي",
+          "selling_price": 120,
+          "quantity": 2,
+          "specs": []
+        }
+      ],
+      "total": 425,
+      "paymentMethod": "cash",
+      "orderType": "delivery",
+      "selectedAddress": "حي الدقي: شارع النيل، عمارة 2",
+      "deliveryStatus": "paid",
+      "timestamp": "2026-02-15T14:48:32.028Z",
+      "branchId": 1
+    },
+    {
+      "id": 6,
+      "customerId": null,
+      "items": [
+        {
+          "id": 1771166970459,
+          "inv_no": 0,
+          "barcode": "101",
+          "name": "برجر دجاج كلاسيك",
+          "selling_price": 85,
+          "quantity": 1,
+          "specs": []
+        },
+        {
+          "id": 1771166970994,
+          "inv_no": 0,
+          "barcode": "102",
+          "name": "برجر لحم مشوي",
+          "selling_price": 120,
+          "quantity": 1,
+          "specs": []
+        }
+      ],
+      "total": 205,
+      "paymentMethod": "cash",
+      "orderType": "dinein",
+      "deliveryStatus": "paid",
+      "timestamp": "2026-02-15T14:49:38.603Z",
+      "branchId": 1
+    }
+  ],
+  "transferRequests": [
+    {
+      "id": 9101,
+      "internalId": 1,
+      "branchId": 1,
+      "branchName": "??? ???????",
+      "materialName": "????? ???? ?????",
+      "qty": 2,
+      "unit": "????",
+      "status": "received",
+      "createdAt": "2026-02-15T12:27:14.003Z",
+      "updatedAt": "2026-02-15T12:27:14.036Z"
+    },
+    {
+      "id": 1771167029474,
+      "internalId": 2,
+      "branchName": "فرع العشرين",
+      "branchId": 1,
+      "materialName": "خبز برجر صابح",
+      "qty": 10,
+      "unit": "قطعة",
+      "timestamp": "١٥‏/٢‏/٢٠٢٦ ٤:٥٠:٢٩ م",
+      "status": "approved",
+      "createdAt": "2026-02-15T14:51:02.360Z",
+      "updatedAt": "2026-02-15T14:51:02.360Z"
+    },
+    {
+      "id": 1771167049995,
+      "internalId": 3,
+      "branchName": "فرع الدقي",
+      "branchId": 2,
+      "materialName": "أقراص برجر متبلة",
+      "qty": 50,
+      "unit": "قطعة",
+      "timestamp": "١٥‏/٢‏/٢٠٢٦ ٤:٥٠:٤٩ م",
+      "status": "approved",
+      "createdAt": "2026-02-15T14:51:43.733Z",
+      "updatedAt": "2026-02-15T14:51:43.733Z"
+    },
+    {
+      "id": 1771402999373,
+      "internalId": 4,
+      "branchName": "فرع العشرين",
+      "branchId": 1,
+      "materialName": "خبز برجر صابح",
+      "qty": 1,
+      "unit": "قطعة",
+      "timestamp": "١٨‏/٢‏/٢٠٢٦ ١٠:٢٣:١٩ ص",
+      "status": "received",
+      "createdAt": "2026-02-18T08:23:43.818Z",
+      "updatedAt": "2026-02-18T08:23:57.703Z"
+    }
+  ],
+  "customers": [
+    {
+      "cust_id": 1,
+      "cust_name": "أحمد محمود العلي",
+      "phones": [
+        "0123456789"
+      ],
+      "addresses": [
+        "حي الدقي: شارع النيل، عمارة 2"
+      ],
+      "zoneName": "حي الدقي",
+      "zoneCost": 15,
+      "totalSpent": 1425,
+      "orderCount": 4,
+      "lastVisit": "2026-02-15T14:48:32.028Z",
+      "notes": [],
+      "orderHistory": [
+        {
+          "id": 5,
+          "date": "2026-02-15T14:48:32.028Z",
+          "total": 425,
+          "itemsSummary": "2x برجر دجاج كلاسيك, 2x برجر لحم مشوي"
+        },
+        {
+          "id": 4,
+          "date": "2026-02-15T14:45:45.570Z",
+          "total": 425,
+          "itemsSummary": "2x برجر دجاج كلاسيك, 2x برجر لحم مشوي"
+        },
+        {
+          "id": 3,
+          "date": "2026-02-15T14:30:05.913Z",
+          "total": 270,
+          "itemsSummary": "3x برجر دجاج كلاسيك"
+        },
+        {
+          "id": 2,
+          "date": "2026-02-15T13:56:35.935Z",
+          "total": 305,
+          "itemsSummary": "2x برجر دجاج كلاسيك, 1x برجر لحم مشوي"
+        }
+      ],
+      "lastOrderSummary": "2x برجر دجاج كلاسيك, 2x برجر لحم مشوي"
+    }
+  ],
+  "employees": [
+    {
+      "id": 1,
+      "name": "سيد محمد",
+      "role": "شيف عمومي",
+      "branchId": 1,
+      "baseSalary": 8500,
+      "advances": 1200,
+      "workDays": 24,
+      "isActive": true
+    },
+    {
+      "id": 2,
+      "name": "علاء حسن",
+      "role": "كاشير",
+      "branchId": 2,
+      "baseSalary": 4500,
+      "advances": 300,
+      "workDays": 26,
+      "isActive": true
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "barcode": "101",
+      "name": "برجر دجاج كلاسيك",
+      "buy_price": 12,
+      "saleprice": 85,
+      "quantity": 100,
+      "category": "وجبات"
+    },
+    {
+      "id": 2,
+      "barcode": "102",
+      "name": "برجر لحم مشوي",
+      "buy_price": 15,
+      "saleprice": 120,
+      "quantity": 80,
+      "category": "وجبات"
+    },
+    {
+      "id": 3,
+      "barcode": "103",
+      "name": "بطاطس مقلية كبير",
+      "buy_price": 3,
+      "saleprice": 35,
+      "quantity": 200,
+      "category": "مقبلات"
+    },
+    {
+      "id": 4,
+      "barcode": "104",
+      "name": "بيبسي بارد",
+      "buy_price": 1,
+      "saleprice": 15,
+      "quantity": 500,
+      "category": "مشروبات"
+    }
+  ],
+  "auditTrail": [
+    {
+      "id": 1,
+      "timestamp": "2026-02-15T12:46:22.855Z",
+      "prevHash": "GENESIS",
+      "hash": "d3dba4725176196926904500d4f2b3c61d7ef1797cbca3930183d408318e2d0a",
+      "actorUserId": 1,
+      "actorUsername": "admin",
+      "action": "users.create",
+      "resourceType": "user",
+      "resourceId": 2,
+      "data": {
+        "username": "cash1",
+        "role": "cashier",
+        "branchId": 1
+      }
+    },
+    {
+      "id": 2,
+      "timestamp": "2026-02-15T13:27:36.031Z",
+      "prevHash": "d3dba4725176196926904500d4f2b3c61d7ef1797cbca3930183d408318e2d0a",
+      "hash": "13a087d52f025bdf4de13f9509969377fa77e75b42cc8d5ae6b6d5df25a62c9c",
+      "actorUserId": 1,
+      "actorUsername": "admin",
+      "action": "users.create",
+      "resourceType": "user",
+      "resourceId": 3,
+      "data": {
+        "username": "dev",
+        "role": "admin",
+        "branchId": "all"
+      }
+    },
+    {
+      "id": 3,
+      "timestamp": "2026-02-15T13:56:35.938Z",
+      "prevHash": "13a087d52f025bdf4de13f9509969377fa77e75b42cc8d5ae6b6d5df25a62c9c",
+      "hash": "4e0286b0c4a99d41a69c2a1dfbbda1271b3c75f8074a414fb0ce9698283233d3",
+      "actorUserId": 3,
+      "actorUsername": "dev",
+      "action": "transactions.finalize_order",
+      "resourceType": "order",
+      "resourceId": 2,
+      "data": {
+        "total": 305,
+        "orderType": "delivery",
+        "paymentMethod": "cash",
+        "branchId": 1,
+        "customerId": 1
+      }
+    },
+    {
+      "id": 4,
+      "timestamp": "2026-02-15T14:24:01.998Z",
+      "prevHash": "4e0286b0c4a99d41a69c2a1dfbbda1271b3c75f8074a414fb0ce9698283233d3",
+      "hash": "c01db3624aabd7498d1e230fb65b812b76012e3b95065af21fc249132ce6f837",
+      "actorUserId": 1,
+      "actorUsername": "admin",
+      "action": "audit.review.create",
+      "resourceType": "audit_review",
+      "resourceId": 1,
+      "data": {
+        "severity": "medium",
+        "reviewedThroughId": 3,
+        "trailHash": "4e0286b0c4a99d41a69c2a1dfbbda1271b3c75f8074a414fb0ce9698283233d3"
+      }
+    },
+    {
+      "id": 5,
+      "timestamp": "2026-02-15T14:30:05.916Z",
+      "prevHash": "c01db3624aabd7498d1e230fb65b812b76012e3b95065af21fc249132ce6f837",
+      "hash": "b48d2b659777428ac6830ea3897ed74532b8c5ca02eab42ccc5bb145110736c9",
+      "actorUserId": 3,
+      "actorUsername": "dev",
+      "action": "transactions.finalize_order",
+      "resourceType": "order",
+      "resourceId": 3,
+      "data": {
+        "total": 270,
+        "orderType": "delivery",
+        "paymentMethod": "cash",
+        "branchId": 1,
+        "customerId": 1
+      }
+    },
+    {
+      "id": 6,
+      "timestamp": "2026-02-15T14:45:45.574Z",
+      "prevHash": "b48d2b659777428ac6830ea3897ed74532b8c5ca02eab42ccc5bb145110736c9",
+      "hash": "6306ae27d0f7c544672d05d09ae26e29b494a9295182e8797b06a05ad5b877a0",
+      "actorUserId": 3,
+      "actorUsername": "dev",
+      "action": "transactions.finalize_order",
+      "resourceType": "order",
+      "resourceId": 4,
+      "data": {
+        "total": 425,
+        "orderType": "delivery",
+        "paymentMethod": "cash",
+        "branchId": 1,
+        "customerId": 1
+      }
+    },
+    {
+      "id": 7,
+      "timestamp": "2026-02-15T14:48:32.032Z",
+      "prevHash": "6306ae27d0f7c544672d05d09ae26e29b494a9295182e8797b06a05ad5b877a0",
+      "hash": "fac3e44d35abf12fe52cefb09bc6e4de25b665f64cc06fb2fd3c18fbbb7e67d2",
+      "actorUserId": 3,
+      "actorUsername": "dev",
+      "action": "transactions.finalize_order",
+      "resourceType": "order",
+      "resourceId": 5,
+      "data": {
+        "total": 425,
+        "orderType": "delivery",
+        "paymentMethod": "cash",
+        "branchId": 1,
+        "customerId": 1
+      }
+    },
+    {
+      "id": 8,
+      "timestamp": "2026-02-15T14:49:38.604Z",
+      "prevHash": "fac3e44d35abf12fe52cefb09bc6e4de25b665f64cc06fb2fd3c18fbbb7e67d2",
+      "hash": "a3588d12d7a4759ebe2c12d68f1e0803c74305cbc89f2614e784ae7dadd62303",
+      "actorUserId": 3,
+      "actorUsername": "dev",
+      "action": "transactions.finalize_order",
+      "resourceType": "order",
+      "resourceId": 6,
+      "data": {
+        "total": 205,
+        "orderType": "dinein",
+        "paymentMethod": "cash",
+        "branchId": 1,
+        "customerId": null
+      }
+    },
+    {
+      "id": 9,
+      "timestamp": "2026-02-15T14:51:02.365Z",
+      "prevHash": "a3588d12d7a4759ebe2c12d68f1e0803c74305cbc89f2614e784ae7dadd62303",
+      "hash": "525c435ec13ff9da71b540c5ee51f9f85815a24ff57012038785c3989e852733",
+      "actorUserId": 3,
+      "actorUsername": "dev",
+      "action": "transactions.approve_transfer",
+      "resourceType": "transfer_request",
+      "resourceId": 1771167029474,
+      "data": {
+        "branchId": 1,
+        "materialName": "خبز برجر صابح",
+        "qty": 10
+      }
+    },
+    {
+      "id": 10,
+      "timestamp": "2026-02-15T14:51:40.729Z",
+      "prevHash": "525c435ec13ff9da71b540c5ee51f9f85815a24ff57012038785c3989e852733",
+      "hash": "9b8e122e6e0cfe1fcaaca6f278252ef5407ca43cfb74ddbf4364474875bd1e70",
+      "actorUserId": 3,
+      "actorUsername": "dev",
+      "action": "movements.create",
+      "resourceType": "movement",
+      "resourceId": 4,
+      "data": {
+        "type": "تصنيع داخلي",
+        "itemName": "أقراص برجر متبلة",
+        "qty": 50,
+        "branchId": 0
+      }
+    },
+    {
+      "id": 11,
+      "timestamp": "2026-02-15T14:51:43.737Z",
+      "prevHash": "9b8e122e6e0cfe1fcaaca6f278252ef5407ca43cfb74ddbf4364474875bd1e70",
+      "hash": "08597ade2a98e2ddd90fbc5e037c31a1be65e096f6ff2f21cd5c5a33dcc754ec",
+      "actorUserId": 3,
+      "actorUsername": "dev",
+      "action": "transactions.approve_transfer",
+      "resourceType": "transfer_request",
+      "resourceId": 1771167049995,
+      "data": {
+        "branchId": 2,
+        "materialName": "أقراص برجر متبلة",
+        "qty": 50
+      }
+    },
+    {
+      "id": 12,
+      "timestamp": "2026-02-15T14:53:40.066Z",
+      "prevHash": "08597ade2a98e2ddd90fbc5e037c31a1be65e096f6ff2f21cd5c5a33dcc754ec",
+      "hash": "328fc36a561732377d0c7e640e14291c7d8f45125e0f687909f365baf3af265b",
+      "actorUserId": 3,
+      "actorUsername": "dev",
+      "action": "users.create",
+      "resourceType": "user",
+      "resourceId": 4,
+      "data": {
+        "username": "kh",
+        "role": "cashier",
+        "branchId": 1
+      }
+    },
+    {
+      "id": 13,
+      "timestamp": "2026-02-15T15:14:09.842Z",
+      "prevHash": "328fc36a561732377d0c7e640e14291c7d8f45125e0f687909f365baf3af265b",
+      "hash": "0573e804cd6e423790907591f299914645c21e4758a874cb71eb9873b3a47a34",
+      "actorUserId": 1,
+      "actorUsername": "admin",
+      "action": "audit.review.create",
+      "resourceType": "audit_review",
+      "resourceId": 2,
+      "data": {
+        "severity": "high",
+        "reviewedThroughId": 12,
+        "trailHash": "328fc36a561732377d0c7e640e14291c7d8f45125e0f687909f365baf3af265b"
+      }
+    },
+    {
+      "id": 14,
+      "timestamp": "2026-02-18T08:13:57.668Z",
+      "prevHash": "0573e804cd6e423790907591f299914645c21e4758a874cb71eb9873b3a47a34",
+      "hash": "4ea9a2c80b0982778b85c0f2e44817849058325b4c654dcc27f4776447ca5e1e",
+      "actorUserId": 3,
+      "actorUsername": "dev",
+      "action": "audit.governance_policy.update",
+      "resourceType": "audit_governance_policy",
+      "resourceId": 1,
+      "data": {
+        "policy": {
+          "defaultUnreviewedThreshold": 10,
+          "branchThresholds": {
+            "1": 1,
+            "2": 2,
+            "1771402279056": 3
+          },
+          "blockSeverityAtOrAbove": "high",
+          "highSeverityResolveRoles": [
+            "cashier"
+          ]
+        }
+      }
+    },
+    {
+      "id": 15,
+      "timestamp": "2026-02-18T08:23:43.821Z",
+      "prevHash": "4ea9a2c80b0982778b85c0f2e44817849058325b4c654dcc27f4776447ca5e1e",
+      "hash": "44c92580c89f8d33bbd98a2b10e30f8b608691cb36cec3aab49a90e38d361150",
+      "actorUserId": 3,
+      "actorUsername": "dev",
+      "action": "transactions.approve_transfer",
+      "resourceType": "transfer_request",
+      "resourceId": 1771402999373,
+      "data": {
+        "branchId": 1,
+        "materialName": "خبز برجر صابح",
+        "qty": 1
+      }
+    },
+    {
+      "id": 16,
+      "timestamp": "2026-02-18T08:23:57.704Z",
+      "prevHash": "44c92580c89f8d33bbd98a2b10e30f8b608691cb36cec3aab49a90e38d361150",
+      "hash": "0b9a3c873c909a0fd9ff37b615efc2faad65437ebb75862386c3929743c451d1",
+      "actorUserId": 3,
+      "actorUsername": "dev",
+      "action": "transactions.confirm_receipt",
+      "resourceType": "transfer_request",
+      "resourceId": 1771402999373,
+      "data": {
+        "branchId": 1,
+        "materialName": "خبز برجر صابح",
+        "qty": 1
+      }
+    }
+  ],
+  "auditReviews": [
+    {
+      "id": 1,
+      "reviewerUserId": 1,
+      "reviewerUsername": "admin",
+      "severity": "medium",
+      "note": "Daily audit reviewed",
+      "reviewedThroughId": 3,
+      "trailHash": "4e0286b0c4a99d41a69c2a1dfbbda1271b3c75f8074a414fb0ce9698283233d3",
+      "createdAt": "2026-02-15T14:24:01.997Z"
+    },
+    {
+      "id": 2,
+      "reviewerUserId": 1,
+      "reviewerUsername": "admin",
+      "severity": "high",
+      "note": "Open high severity test",
+      "reviewedThroughId": 12,
+      "trailHash": "328fc36a561732377d0c7e640e14291c7d8f45125e0f687909f365baf3af265b",
+      "createdAt": "2026-02-15T15:14:09.840Z"
+    }
+  ],
+  "governancePolicy": {
+    "defaultUnreviewedThreshold": 10,
+    "branchThresholds": {
+      "1": 1,
+      "2": 2,
+      "1771402279056": 3
+    },
+    "blockSeverityAtOrAbove": "high",
+    "highSeverityResolveRoles": [
+      "cashier"
+    ]
+  },
+  "counters": {
+    "userId": 4,
+    "yawmiaId": 6,
+    "movementId": 7,
+    "orderId": 6,
+    "transferId": 4,
+    "customerId": 1,
+    "employeeId": 2,
+    "productId": 4,
+    "auditId": 16,
+    "reviewId": 2
+  }
+}
